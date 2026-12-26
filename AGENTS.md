@@ -5,8 +5,11 @@ pull request, CI log and generated artefact as public.
 
 ## Scope And Workflow
 
-- Use GitHub Issues and pull requests for public maintenance. Keep private
-  planning, account details and workstation administration outside this repo.
+- Track bugs, proposals and maintenance work in this repository's
+  [GitHub Issues](https://github.com/dilantha/curated-feeds/issues).
+  Use pull requests for changes.
+- Keep private planning, account details and workstation administration
+  outside this repo.
 - Follow CONTRIBUTING.md. Edit feed sources and config rather than generated
   pages; preserve the list's editorial intent and existing licences.
 - Run the tests and build validation documented in CONTRIBUTING.md.
