@@ -1,3 +1,8 @@
 HANDOVER.md
 apple-macos-ios-feeds.opml
 /bin/
+.DS_Store
+.env
+.env.*
+!.env.example
+/health.json

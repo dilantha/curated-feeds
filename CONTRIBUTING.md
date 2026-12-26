@@ -19,3 +19,11 @@ go run ./cmd/feeds build --check
 
 Lists and documentation use CC0-1.0; code and workflows use MIT. Contributions
 use the corresponding licence. Follow the code of conduct.
+
+## Privacy before submitting
+
+Issues, pull requests, commits and Actions logs are public. Submit only official
+public feeds. Do not include private reader exports, authenticated or signed feed
+URLs, subscription tokens, personal contact details or unredacted diagnostics.
+Use synthetic data for tests and examples. Review generated OPML and pages too:
+they reproduce source URLs. Keep private incident details out of public issues.

@@ -19,5 +19,5 @@ for owner selection. Do not add candidates without approval.
 ## Stage 3 — Publish-ready
 
 Finish documentation, licensing, contribution guidance and workflows; test
-fork customisation and have the owner test OPML in a reader. Keep GitHub
-private until the owner decides to publish.
+fork customisation and have the owner test OPML in a reader. The repository is now public and maintained through GitHub Issues and pull
+requests. Follow AGENTS.md for privacy review before publishing changes.

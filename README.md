@@ -33,8 +33,7 @@ GitHub page also works. Free readers with OPML import include
 [NetNewsWire](https://netnewswire.com/help/mac/6.0/en/import-opml.html) and
 [FreshRSS](https://freshrss.github.io/FreshRSS/en/users/04_Subscriptions.html).
 Importing creates a one-off copy; later changes here only appear automatically
-if your reader can subscribe to an OPML URL. Raw downloads require repository
-access while this collection is private.
+if your reader can subscribe to an OPML URL.
 
 ## Make it your own
 

@@ -2,6 +2,9 @@ name: Suggest a feed
 description: Suggest an official feed for the collection.
 title: "Feed suggestion: "
 body:
+  - type: markdown
+    attributes:
+      value: "This issue is public. Share only official public URLs; exclude private feeds, subscription tokens, personal details and reader exports."
   - type: input
     id: site
     attributes:
