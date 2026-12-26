@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Dilantha&#39;s Curated Feeds: Apple</title>
+    <ownerName>Dilantha Nanayakkara</ownerName>
+  </head>
+  <body>
+    <outline text="Official" title="Official">
+      <outline text="Apple Newsroom" title="Apple Newsroom" type="rss" xmlUrl="https://www.apple.com/newsroom/rss-feed.rss" htmlUrl="https://www.apple.com/newsroom/" description="Official Apple press releases and newsroom updates."></outline>
+      <outline text="Apple Developer News" title="Apple Developer News" type="rss" xmlUrl="https://developer.apple.com/news/rss/news.rss" htmlUrl="https://developer.apple.com/news/" description="Official Apple developer news, SDK releases and announcements."></outline>
+    </outline>
+    <outline text="News" title="News">
+      <outline text="MacRumors" title="MacRumors" type="rss" xmlUrl="https://feeds.macrumors.com/MacRumors-All" htmlUrl="https://www.macrumors.com/" description="Apple news, rumours, reviews and buying guides."></outline>
+      <outline text="9to5Mac" title="9to5Mac" type="rss" xmlUrl="https://9to5mac.com/feed/" htmlUrl="https://9to5mac.com/" description="Apple news, reviews, tutorials and deals."></outline>
+      <outline text="AppleInsider" title="AppleInsider" type="rss" xmlUrl="https://appleinsider.com/rss/news" htmlUrl="https://appleinsider.com/" description="Apple news, reviews, price guides and deals."></outline>
+      <outline text="Macworld" title="Macworld" type="rss" xmlUrl="https://www.macworld.com/feed" htmlUrl="https://www.macworld.com/" description="Apple reviews, how-tos, buying advice and news."></outline>
+      <outline text="Cult of Mac" title="Cult of Mac" type="rss" xmlUrl="https://www.cultofmac.com/feed/" htmlUrl="https://www.cultofmac.com/" description="Daily Apple news, reviews, how-tos and deals."></outline>
+      <outline text="The Mac Observer" title="The Mac Observer" type="rss" xmlUrl="https://www.macobserver.com/feed/" htmlUrl="https://www.macobserver.com/" description="Apple news, analysis and reviews."></outline>
+      <outline text="iMore" title="iMore" type="rss" xmlUrl="https://www.imore.com/feeds.xml" htmlUrl="https://www.imore.com/" description="Apple news, reviews, deals and help."></outline>
+      <outline text="iDownloadBlog" title="iDownloadBlog" type="rss" xmlUrl="https://www.idownloadblog.com/feed/" htmlUrl="https://www.idownloadblog.com/" description="iPhone, iPad, Mac news, tutorials and app coverage."></outline>
+      <outline text="TidBITS" title="TidBITS" type="rss" xmlUrl="https://tidbits.com/feed/" htmlUrl="https://tidbits.com/" description="Long-running Apple analysis, news and newsletters."></outline>
+      <outline text="9to5Toys" title="9to5Toys" type="rss" xmlUrl="https://9to5toys.com/feed/" htmlUrl="https://9to5toys.com/" description="High-volume feed — may flood a reader. Daily deals and discounts, including Apple offers."></outline>
+    </outline>
+    <outline text="Blogs &amp; Analysis" title="Blogs &amp; Analysis">
+      <outline text="MacStories" title="MacStories" type="rss" xmlUrl="https://www.macstories.net/feed/" htmlUrl="https://www.macstories.net/" description="In-depth app reviews, iPad workflows, Shortcuts and Apple commentary."></outline>
+      <outline text="Six Colors" title="Six Colors" type="rss" xmlUrl="https://feedpress.me/sixcolors" htmlUrl="https://sixcolors.com/" description="Jason Snell&#39;s Apple analysis, app reports and commentary."></outline>
+      <outline text="Daring Fireball" title="Daring Fireball" type="rss" xmlUrl="https://daringfireball.net/feeds/main" htmlUrl="https://daringfireball.net/" description="John Gruber&#39;s Apple analysis and link blog."></outline>
+      <outline text="512 Pixels" title="512 Pixels" type="rss" xmlUrl="https://512pixels.net/feed.xml" htmlUrl="https://512pixels.net/" description="Apple history, editorial commentary and podcasts."></outline>
+      <outline text="The Loop" title="The Loop" type="rss" xmlUrl="https://loopinsight.com/feed/" htmlUrl="https://loopinsight.com/" description="Jim Dalrymple&#39;s Apple news and commentary."></outline>
+      <outline text="The Verge — Apple" title="The Verge — Apple" type="rss" xmlUrl="https://www.theverge.com/rss/apple/index.xml" htmlUrl="https://www.theverge.com/apple" description="Apple news, reviews and culture coverage from The Verge."></outline>
+      <outline text="Ars Technica — Apple" title="Ars Technica — Apple" type="rss" xmlUrl="https://arstechnica.com/apple/feed/" htmlUrl="https://arstechnica.com/apple/" description="In-depth Apple reporting, policy analysis and reviews."></outline>
+    </outline>
+    <outline text="Swift Dev" title="Swift Dev">
+      <outline text="Swift.org Blog" title="Swift.org Blog" type="rss" xmlUrl="https://www.swift.org/atom.xml" htmlUrl="https://www.swift.org/blog/" description="Official Swift language news, release notes and community updates."></outline>
+      <outline text="Hacking with Swift" title="Hacking with Swift" type="rss" xmlUrl="https://www.hackingwithswift.com/articles/rss" htmlUrl="https://www.hackingwithswift.com/" description="Swift, SwiftUI and iOS tutorials and articles."></outline>
+      <outline text="Kodeco iOS" title="Kodeco iOS" type="rss" xmlUrl="https://www.kodeco.com/ios/feed" htmlUrl="https://www.kodeco.com/ios" description="iOS and Swift tutorials, books and courses."></outline>
+      <outline text="Swift by Sundell" title="Swift by Sundell" type="rss" xmlUrl="https://www.swiftbysundell.com/rss" htmlUrl="https://www.swiftbysundell.com/" description="Swift articles, podcasts and API-design guidance."></outline>
+      <outline text="SwiftLee" title="SwiftLee" type="rss" xmlUrl="https://www.avanderlee.com/feed/" htmlUrl="https://www.avanderlee.com/" description="Weekly Swift, SwiftUI and Xcode articles."></outline>
+      <outline text="Point-Free Videos" title="Point-Free Videos" type="rss" xmlUrl="https://www.pointfree.co/feed/episodes.xml" htmlUrl="https://www.pointfree.co/" description="Advanced Swift video episodes from Point-Free."></outline>
+      <outline text="NSHipster" title="NSHipster" type="rss" xmlUrl="https://nshipster.com/feed.xml" htmlUrl="https://nshipster.com/" description="Deep dives into Cocoa, Objective-C and Swift topics."></outline>
+      <outline text="iOS Dev Weekly" title="iOS Dev Weekly" type="rss" xmlUrl="https://iosdevweekly.com/issues.rss" htmlUrl="https://iosdevweekly.com/" description="Curated weekly iOS development newsletter."></outline>
+      <outline text="Donny Wals" title="Donny Wals" type="rss" xmlUrl="https://www.donnywals.com/feed/" htmlUrl="https://www.donnywals.com/" description="Practical Swift concurrency, SwiftUI and Core Data tutorials."></outline>
+      <outline text="Swift with Majid" title="Swift with Majid" type="rss" xmlUrl="https://swiftwithmajid.com/feed.xml" htmlUrl="https://swiftwithmajid.com/" description="Weekly SwiftUI, accessibility and architecture articles."></outline>
+      <outline text="Michael Tsai&#39;s Blog" title="Michael Tsai&#39;s Blog" type="rss" xmlUrl="https://mjtsai.com/blog/feed/" htmlUrl="https://mjtsai.com/blog/" description="Daily link blog on Apple development, Xcode, Swift and macOS bugs."></outline>
+      <outline text="objc.io" title="objc.io" type="rss" xmlUrl="https://www.objc.io/feed.xml" htmlUrl="https://www.objc.io/blog/" description="Advanced Swift and SwiftUI articles, books and videos."></outline>
+    </outline>
+    <outline text="Tips &amp; Apps" title="Tips &amp; Apps">
+      <outline text="OS X Daily" title="OS X Daily" type="rss" xmlUrl="https://osxdaily.com/feed/" htmlUrl="https://osxdaily.com/" description="Practical Mac and iPhone tips, tricks and tutorials."></outline>
+      <outline text="Setapp Blog" title="Setapp Blog" type="rss" xmlUrl="https://setapp.com/rss" htmlUrl="https://setapp.com/blog" description="Setapp news, app recommendations and Mac/iOS workflows."></outline>
+      <outline text="Homebrew Blog" title="Homebrew Blog" type="rss" xmlUrl="https://brew.sh/atom.xml" htmlUrl="https://brew.sh/" description="Homebrew release notes and package-manager news."></outline>
+      <outline text="MacUpdate" title="MacUpdate" type="rss" xmlUrl="https://feeds.feedburner.com/macupdate/apps" htmlUrl="https://www.macupdate.com/" description="High-volume feed — may flood a reader. Mac app updates and releases from MacUpdate."></outline>
+      <outline text="iFixit News" title="iFixit News" type="rss" xmlUrl="https://www.ifixit.com/News/rss" htmlUrl="https://www.ifixit.com/News" description="Repair journalism, teardowns and right-to-repair coverage from iFixit."></outline>
+      <outline text="Mr. Macintosh" title="Mr. Macintosh" type="rss" xmlUrl="https://mrmacintosh.com/feed/" htmlUrl="https://mrmacintosh.com/" description="Enterprise Mac administration, macOS installers and update tracking."></outline>
+      <outline text="The Eclectic Light Company" title="The Eclectic Light Company" type="rss" xmlUrl="https://eclecticlight.co/feed/" htmlUrl="https://eclecticlight.co/" description="macOS internals, security, logging and update analysis."></outline>
+      <outline text="iClarified" title="iClarified" type="rss" xmlUrl="https://www.iclarified.com/rss/rss.xml" htmlUrl="https://www.iclarified.com/" description="Apple tutorials, firmware links and how-tos."></outline>
+    </outline>
+    <outline text="Podcasts" title="Podcasts">
+      <outline text="The Talk Show" title="The Talk Show" type="rss" xmlUrl="https://daringfireball.net/thetalkshow/rss" htmlUrl="https://daringfireball.net/thetalkshow/" description="John Gruber&#39;s Apple and technology interviews."></outline>
+      <outline text="Accidental Tech Podcast" title="Accidental Tech Podcast" type="rss" xmlUrl="https://atp.fm/rss" htmlUrl="https://atp.fm/" description="Marco Arment, Casey Liss and John Siracusa on Apple and technology."></outline>
+      <outline text="MacBreak Weekly" title="MacBreak Weekly" type="rss" xmlUrl="https://feeds.twit.tv/mbw.xml" htmlUrl="https://twit.tv/shows/macbreak-weekly" description="TWiT&#39;s long-running Apple news roundtable."></outline>
+      <outline text="Mac Power Users" title="Mac Power Users" type="rss" xmlUrl="https://relay.fm/mpu/feed" htmlUrl="https://www.relay.fm/mpu" description="Getting the most from Apple technology and workflows."></outline>
+      <outline text="Upgrade" title="Upgrade" type="rss" xmlUrl="https://relay.fm/upgrade/feed" htmlUrl="https://www.relay.fm/upgrade" description="Jason Snell and Myke Hurley on Apple and technology."></outline>
+      <outline text="Connected" title="Connected" type="rss" xmlUrl="https://relay.fm/connected/feed" htmlUrl="https://www.relay.fm/connected" description="Weekly panel discussion on Apple and technology."></outline>
+    </outline>
+    <outline text="Forums" title="Forums">
+      <outline text="MacRumors Forums" title="MacRumors Forums" type="rss" xmlUrl="https://forums.macrumors.com/forums/-/index.rss" htmlUrl="https://forums.macrumors.com/" description="High-volume feed — may flood a reader. Apple, Mac, iPhone and iPad discussion forums."></outline>
+      <outline text="Ask Different" title="Ask Different" type="rss" xmlUrl="https://apple.stackexchange.com/feeds" htmlUrl="https://apple.stackexchange.com/" description="High-volume feed — may flood a reader. Stack Exchange Q&amp;A for Apple hardware, macOS, iOS and apps."></outline>
+      <outline text="App Store Distribution &amp; Marketing" title="App Store Distribution &amp; Marketing" type="rss" xmlUrl="https://developer.apple.com/forums/topics/rssFeed/app-store-distribution-and-marketing" htmlUrl="https://developer.apple.com/forums/" description="Apple Developer Forums: App Store distribution and marketing topics."></outline>
+      <outline text="Developer Tools &amp; Services" title="Developer Tools &amp; Services" type="rss" xmlUrl="https://developer.apple.com/forums/topics/rssFeed/developer-tools-and-services" htmlUrl="https://developer.apple.com/forums/" description="Apple Developer Forums: Xcode, developer tools and services."></outline>
+      <outline text="Machine Learning &amp; AI" title="Machine Learning &amp; AI" type="rss" xmlUrl="https://developer.apple.com/forums/topics/rssFeed/machine-learning-and-ai" htmlUrl="https://developer.apple.com/forums/" description="Apple Developer Forums: machine learning and AI topics."></outline>
+      <outline text="UI Frameworks" title="UI Frameworks" type="rss" xmlUrl="https://developer.apple.com/forums/topics/rssFeed/ui-frameworks-topic" htmlUrl="https://developer.apple.com/forums/" description="Apple Developer Forums: UI framework topics."></outline>
+    </outline>
+  </body>
+</opml>

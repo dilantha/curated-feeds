@@ -1,0 +1,16 @@
+title: Dilantha's Curated Feeds
+tagline: The sites, blogs and podcasts I follow, sorted by topic.
+curator:
+  name: Dilantha Nanayakkara
+  bio: I'm Dilantha Nanayakkara, a software engineer in Melbourne, Australia. These are the feeds I follow.
+  links:
+    - label: CalmCode
+      url: https://calmcode.co
+    - label: X
+      url: https://x.com/dilantha
+    - label: Medium
+      url: https://medium.com/@dilantha
+github:
+  owner: dilantha
+  repo: curated-feeds
+  branch: main

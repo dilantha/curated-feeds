@@ -1,0 +1,225 @@
+title: Apple
+description: Apple news, Mac tips, Swift and podcasts.
+groups:
+  - name: Official
+    feeds:
+      - title: Apple Newsroom
+        feed: https://www.apple.com/newsroom/rss-feed.rss
+        site: https://www.apple.com/newsroom/
+        description: Official Apple press releases and newsroom updates.
+      - title: Apple Developer News
+        feed: https://developer.apple.com/news/rss/news.rss
+        site: https://developer.apple.com/news/
+        description: Official Apple developer news, SDK releases and announcements.
+  - name: News
+    feeds:
+      - title: MacRumors
+        feed: https://feeds.macrumors.com/MacRumors-All
+        site: https://www.macrumors.com/
+        description: Apple news, rumours, reviews and buying guides.
+      - title: 9to5Mac
+        feed: https://9to5mac.com/feed/
+        site: https://9to5mac.com/
+        description: Apple news, reviews, tutorials and deals.
+      - title: AppleInsider
+        feed: https://appleinsider.com/rss/news
+        site: https://appleinsider.com/
+        description: Apple news, reviews, price guides and deals.
+      - title: Macworld
+        feed: https://www.macworld.com/feed
+        site: https://www.macworld.com/
+        description: Apple reviews, how-tos, buying advice and news.
+      - title: Cult of Mac
+        feed: https://www.cultofmac.com/feed/
+        site: https://www.cultofmac.com/
+        description: Daily Apple news, reviews, how-tos and deals.
+      - title: The Mac Observer
+        feed: https://www.macobserver.com/feed/
+        site: https://www.macobserver.com/
+        description: Apple news, analysis and reviews.
+      - title: iMore
+        feed: https://www.imore.com/feeds.xml
+        site: https://www.imore.com/
+        description: Apple news, reviews, deals and help.
+      - title: iDownloadBlog
+        feed: https://www.idownloadblog.com/feed/
+        site: https://www.idownloadblog.com/
+        description: iPhone, iPad, Mac news, tutorials and app coverage.
+      - title: TidBITS
+        feed: https://tidbits.com/feed/
+        site: https://tidbits.com/
+        description: Long-running Apple analysis, news and newsletters.
+      - title: 9to5Toys
+        feed: https://9to5toys.com/feed/
+        site: https://9to5toys.com/
+        description: High-volume feed — may flood a reader. Daily deals and discounts, including Apple offers.
+        noisy: true
+  - name: Blogs & Analysis
+    feeds:
+      - title: MacStories
+        feed: https://www.macstories.net/feed/
+        site: https://www.macstories.net/
+        description: In-depth app reviews, iPad workflows, Shortcuts and Apple commentary.
+      - title: Six Colors
+        feed: https://feedpress.me/sixcolors
+        site: https://sixcolors.com/
+        description: Jason Snell's Apple analysis, app reports and commentary.
+      - title: Daring Fireball
+        feed: https://daringfireball.net/feeds/main
+        site: https://daringfireball.net/
+        description: John Gruber's Apple analysis and link blog.
+      - title: 512 Pixels
+        feed: https://512pixels.net/feed.xml
+        site: https://512pixels.net/
+        description: Apple history, editorial commentary and podcasts.
+      - title: The Loop
+        feed: https://loopinsight.com/feed/
+        site: https://loopinsight.com/
+        description: Jim Dalrymple's Apple news and commentary.
+      - title: The Verge — Apple
+        feed: https://www.theverge.com/rss/apple/index.xml
+        site: https://www.theverge.com/apple
+        description: Apple news, reviews and culture coverage from The Verge.
+      - title: Ars Technica — Apple
+        feed: https://arstechnica.com/apple/feed/
+        site: https://arstechnica.com/apple/
+        description: In-depth Apple reporting, policy analysis and reviews.
+  - name: Swift Dev
+    feeds:
+      - title: Swift.org Blog
+        feed: https://www.swift.org/atom.xml
+        site: https://www.swift.org/blog/
+        description: Official Swift language news, release notes and community updates.
+      - title: Hacking with Swift
+        feed: https://www.hackingwithswift.com/articles/rss
+        site: https://www.hackingwithswift.com/
+        description: Swift, SwiftUI and iOS tutorials and articles.
+      - title: Kodeco iOS
+        feed: https://www.kodeco.com/ios/feed
+        site: https://www.kodeco.com/ios
+        description: iOS and Swift tutorials, books and courses.
+      - title: Swift by Sundell
+        feed: https://www.swiftbysundell.com/rss
+        site: https://www.swiftbysundell.com/
+        description: Swift articles, podcasts and API-design guidance.
+      - title: SwiftLee
+        feed: https://www.avanderlee.com/feed/
+        site: https://www.avanderlee.com/
+        description: Weekly Swift, SwiftUI and Xcode articles.
+      - title: Point-Free Videos
+        feed: https://www.pointfree.co/feed/episodes.xml
+        site: https://www.pointfree.co/
+        description: Advanced Swift video episodes from Point-Free.
+      - title: NSHipster
+        feed: https://nshipster.com/feed.xml
+        site: https://nshipster.com/
+        description: Deep dives into Cocoa, Objective-C and Swift topics.
+      - title: iOS Dev Weekly
+        feed: https://iosdevweekly.com/issues.rss
+        site: https://iosdevweekly.com/
+        description: Curated weekly iOS development newsletter.
+      - title: Donny Wals
+        feed: https://www.donnywals.com/feed/
+        site: https://www.donnywals.com/
+        description: Practical Swift concurrency, SwiftUI and Core Data tutorials.
+      - title: Swift with Majid
+        feed: https://swiftwithmajid.com/feed.xml
+        site: https://swiftwithmajid.com/
+        description: Weekly SwiftUI, accessibility and architecture articles.
+      - title: Michael Tsai's Blog
+        feed: https://mjtsai.com/blog/feed/
+        site: https://mjtsai.com/blog/
+        description: Daily link blog on Apple development, Xcode, Swift and macOS bugs.
+      - title: objc.io
+        feed: https://www.objc.io/feed.xml
+        site: https://www.objc.io/blog/
+        description: Advanced Swift and SwiftUI articles, books and videos.
+  - name: Tips & Apps
+    feeds:
+      - title: OS X Daily
+        feed: https://osxdaily.com/feed/
+        site: https://osxdaily.com/
+        description: Practical Mac and iPhone tips, tricks and tutorials.
+      - title: Setapp Blog
+        feed: https://setapp.com/rss
+        site: https://setapp.com/blog
+        description: Setapp news, app recommendations and Mac/iOS workflows.
+      - title: Homebrew Blog
+        feed: https://brew.sh/atom.xml
+        site: https://brew.sh/
+        description: Homebrew release notes and package-manager news.
+      - title: MacUpdate
+        feed: https://feeds.feedburner.com/macupdate/apps
+        site: https://www.macupdate.com/
+        description: High-volume feed — may flood a reader. Mac app updates and releases from MacUpdate.
+        noisy: true
+      - title: iFixit News
+        feed: https://www.ifixit.com/News/rss
+        site: https://www.ifixit.com/News
+        description: Repair journalism, teardowns and right-to-repair coverage from iFixit.
+      - title: Mr. Macintosh
+        feed: https://mrmacintosh.com/feed/
+        site: https://mrmacintosh.com/
+        description: Enterprise Mac administration, macOS installers and update tracking.
+      - title: The Eclectic Light Company
+        feed: https://eclecticlight.co/feed/
+        site: https://eclecticlight.co/
+        description: macOS internals, security, logging and update analysis.
+      - title: iClarified
+        feed: https://www.iclarified.com/rss/rss.xml
+        site: https://www.iclarified.com/
+        description: Apple tutorials, firmware links and how-tos.
+  - name: Podcasts
+    feeds:
+      - title: The Talk Show
+        feed: https://daringfireball.net/thetalkshow/rss
+        site: https://daringfireball.net/thetalkshow/
+        description: John Gruber's Apple and technology interviews.
+      - title: Accidental Tech Podcast
+        feed: https://atp.fm/rss
+        site: https://atp.fm/
+        description: Marco Arment, Casey Liss and John Siracusa on Apple and technology.
+      - title: MacBreak Weekly
+        feed: https://feeds.twit.tv/mbw.xml
+        site: https://twit.tv/shows/macbreak-weekly
+        description: TWiT's long-running Apple news roundtable.
+      - title: Mac Power Users
+        feed: https://relay.fm/mpu/feed
+        site: https://www.relay.fm/mpu
+        description: Getting the most from Apple technology and workflows.
+      - title: Upgrade
+        feed: https://relay.fm/upgrade/feed
+        site: https://www.relay.fm/upgrade
+        description: Jason Snell and Myke Hurley on Apple and technology.
+      - title: Connected
+        feed: https://relay.fm/connected/feed
+        site: https://www.relay.fm/connected
+        description: Weekly panel discussion on Apple and technology.
+  - name: Forums
+    feeds:
+      - title: MacRumors Forums
+        feed: https://forums.macrumors.com/forums/-/index.rss
+        site: https://forums.macrumors.com/
+        description: High-volume feed — may flood a reader. Apple, Mac, iPhone and iPad discussion forums.
+        noisy: true
+      - title: Ask Different
+        feed: https://apple.stackexchange.com/feeds
+        site: https://apple.stackexchange.com/
+        description: High-volume feed — may flood a reader. Stack Exchange Q&A for Apple hardware, macOS, iOS and apps.
+        noisy: true
+      - title: App Store Distribution & Marketing
+        feed: https://developer.apple.com/forums/topics/rssFeed/app-store-distribution-and-marketing
+        site: https://developer.apple.com/forums/
+        description: 'Apple Developer Forums: App Store distribution and marketing topics.'
+      - title: Developer Tools & Services
+        feed: https://developer.apple.com/forums/topics/rssFeed/developer-tools-and-services
+        site: https://developer.apple.com/forums/
+        description: 'Apple Developer Forums: Xcode, developer tools and services.'
+      - title: Machine Learning & AI
+        feed: https://developer.apple.com/forums/topics/rssFeed/machine-learning-and-ai
+        site: https://developer.apple.com/forums/
+        description: 'Apple Developer Forums: machine learning and AI topics.'
+      - title: UI Frameworks
+        feed: https://developer.apple.com/forums/topics/rssFeed/ui-frameworks-topic
+        site: https://developer.apple.com/forums/
+        description: 'Apple Developer Forums: UI framework topics.'
