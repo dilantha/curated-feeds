@@ -1,0 +1,28 @@
+name: Suggest a feed
+description: Suggest an official feed for the collection.
+title: "Feed suggestion: "
+body:
+  - type: input
+    id: site
+    attributes:
+      label: Site name and URL
+    validations:
+      required: true
+  - type: input
+    id: feed
+    attributes:
+      label: Official feed URL
+    validations:
+      required: true
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why it belongs and latest post date
+    validations:
+      required: true

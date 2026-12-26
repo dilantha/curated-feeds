@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Dilantha&#39;s Curated Feeds: AI coding</title>
+    <ownerName>Dilantha Nanayakkara</ownerName>
+  </head>
+  <body>
+    <outline text="Sources" title="Sources">
+      <outline text="Simon Willison" title="Simon Willison" type="rss" xmlUrl="https://simonwillison.net/atom/everything/" htmlUrl="https://simonwillison.net/" description="Reproducible LLM and agent experiments; broader software posts too."></outline>
+      <outline text="Latent Space" title="Latent Space" type="rss" xmlUrl="https://www.latent.space/feed" htmlUrl="https://www.latent.space/" description="AI engineering interviews and agent tooling; high volume."></outline>
+      <outline text="Armin Ronacher" title="Armin Ronacher" type="rss" xmlUrl="https://lucumr.pocoo.org/feed.atom" htmlUrl="https://lucumr.pocoo.org/" description="First-hand agent workflows and software design; wider programming too."></outline>
+      <outline text="Mitchell Hashimoto" title="Mitchell Hashimoto" type="rss" xmlUrl="https://mitchellh.com/feed.xml" htmlUrl="https://mitchellh.com/" description="Real engineering projects and AI adoption; broader systems writing."></outline>
+      <outline text="Hamel Husain" title="Hamel Husain" type="rss" xmlUrl="https://hamel.dev/index.xml" htmlUrl="https://hamel.dev/" description="Evaluation methods for making AI applications more reliable."></outline>
+      <outline text="Hugging Face" title="Hugging Face" type="rss" xmlUrl="https://huggingface.co/blog/feed.xml" htmlUrl="https://huggingface.co/blog" description="Open models, local inference and agent tooling; broad ML coverage."></outline>
+      <outline text="OpenAI News" title="OpenAI News" type="rss" xmlUrl="https://openai.com/news/rss.xml" htmlUrl="https://openai.com/news/" description="Official model and API announcements; broad company news too."></outline>
+      <outline text="GitHub AI" title="GitHub AI" type="rss" xmlUrl="https://github.blog/ai-and-ml/feed/" htmlUrl="https://github.blog/ai-and-ml/" description="Copilot workflows and coding-agent guidance; feed includes other GitHub news."></outline>
+      <outline text="Addy Osmani" title="Addy Osmani" type="rss" xmlUrl="https://addyosmani.com/rss.xml" htmlUrl="https://addyosmani.com/blog/" description="Agent workflows, code quality and engineering judgement."></outline>
+      <outline text="Steve Yegge" title="Steve Yegge" type="rss" xmlUrl="https://medium.com/feed/@steve-yegge" htmlUrl="https://steve-yegge.medium.com/" description="Opinionated accounts of agent-assisted development; Medium access varies."></outline>
+      <outline text="Thorsten Ball" title="Thorsten Ball" type="rss" xmlUrl="https://registerspill.thorstenball.com/feed" htmlUrl="https://registerspill.thorstenball.com/" description="Programming craft and agent experiments; mixed weekly reading."></outline>
+      <outline text="Pragmatic Engineer" title="Pragmatic Engineer" type="rss" xmlUrl="https://newsletter.pragmaticengineer.com/feed" htmlUrl="https://newsletter.pragmaticengineer.com/" description="Engineering teams and AI adoption; some articles are paid."></outline>
+      <outline text="fast.ai" title="fast.ai" type="rss" xmlUrl="https://www.fast.ai/index.xml" htmlUrl="https://www.fast.ai/" description="Practical AI education and critical analysis; wider than coding agents."></outline>
+      <outline text="Eugene Yan" title="Eugene Yan" type="rss" xmlUrl="https://eugeneyan.com/rss/" htmlUrl="https://eugeneyan.com/" description="LLM evaluations and production systems; more technical."></outline>
+      <outline text="Baldur Bjarnason" title="Baldur Bjarnason" type="rss" xmlUrl="https://www.baldurbjarnason.com/index.xml" htmlUrl="https://www.baldurbjarnason.com/" description="Critical views on AI and software work; mixed personal writing."></outline>
+      <outline text="Will Larson" title="Will Larson" type="rss" xmlUrl="https://lethain.com/feeds/" htmlUrl="https://lethain.com/" description="Engineering leadership and organisational effects of AI."></outline>
+      <outline text="Drew Breunig" title="Drew Breunig" type="rss" xmlUrl="https://www.dbreunig.com/feed.xml" htmlUrl="https://www.dbreunig.com/" description="Context engineering, agent behaviour and practical AI analysis."></outline>
+    </outline>
+  </body>
+</opml>

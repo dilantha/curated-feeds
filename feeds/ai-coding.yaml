@@ -1,0 +1,74 @@
+title: AI coding
+description: AI-assisted development, agents and LLM tools.
+groups:
+  - name: Sources
+    feeds:
+      - title: Simon Willison
+        feed: https://simonwillison.net/atom/everything/
+        site: https://simonwillison.net/
+        description: Reproducible LLM and agent experiments; broader software posts too.
+      - title: Latent Space
+        feed: https://www.latent.space/feed
+        site: https://www.latent.space/
+        description: AI engineering interviews and agent tooling; high volume.
+        noisy: true
+      - title: Armin Ronacher
+        feed: https://lucumr.pocoo.org/feed.atom
+        site: https://lucumr.pocoo.org/
+        description: First-hand agent workflows and software design; wider programming too.
+      - title: Mitchell Hashimoto
+        feed: https://mitchellh.com/feed.xml
+        site: https://mitchellh.com/
+        description: Real engineering projects and AI adoption; broader systems writing.
+      - title: Hamel Husain
+        feed: https://hamel.dev/index.xml
+        site: https://hamel.dev/
+        description: Evaluation methods for making AI applications more reliable.
+      - title: Hugging Face
+        feed: https://huggingface.co/blog/feed.xml
+        site: https://huggingface.co/blog
+        description: Open models, local inference and agent tooling; broad ML coverage.
+      - title: OpenAI News
+        feed: https://openai.com/news/rss.xml
+        site: https://openai.com/news/
+        description: Official model and API announcements; broad company news too.
+      - title: GitHub AI
+        feed: https://github.blog/ai-and-ml/feed/
+        site: https://github.blog/ai-and-ml/
+        description: Copilot workflows and coding-agent guidance; feed includes other GitHub news.
+      - title: Addy Osmani
+        feed: https://addyosmani.com/rss.xml
+        site: https://addyosmani.com/blog/
+        description: Agent workflows, code quality and engineering judgement.
+      - title: Steve Yegge
+        feed: https://medium.com/feed/@steve-yegge
+        site: https://steve-yegge.medium.com/
+        description: Opinionated accounts of agent-assisted development; Medium access varies.
+      - title: Thorsten Ball
+        feed: https://registerspill.thorstenball.com/feed
+        site: https://registerspill.thorstenball.com/
+        description: Programming craft and agent experiments; mixed weekly reading.
+      - title: Pragmatic Engineer
+        feed: https://newsletter.pragmaticengineer.com/feed
+        site: https://newsletter.pragmaticengineer.com/
+        description: Engineering teams and AI adoption; some articles are paid.
+      - title: fast.ai
+        feed: https://www.fast.ai/index.xml
+        site: https://www.fast.ai/
+        description: Practical AI education and critical analysis; wider than coding agents.
+      - title: Eugene Yan
+        feed: https://eugeneyan.com/rss/
+        site: https://eugeneyan.com/
+        description: LLM evaluations and production systems; more technical.
+      - title: Baldur Bjarnason
+        feed: https://www.baldurbjarnason.com/index.xml
+        site: https://www.baldurbjarnason.com/
+        description: Critical views on AI and software work; mixed personal writing.
+      - title: Will Larson
+        feed: https://lethain.com/feeds/
+        site: https://lethain.com/
+        description: Engineering leadership and organisational effects of AI.
+      - title: Drew Breunig
+        feed: https://www.dbreunig.com/feed.xml
+        site: https://www.dbreunig.com/
+        description: Context engineering, agent behaviour and practical AI analysis.

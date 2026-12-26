@@ -11,7 +11,9 @@ A personal collection for people who follow a subject.
 <!-- feeds:topics:start -->
 | Topic | Description | Feeds |
 | --- | --- | ---: |
+| [AI coding](topics/ai-coding.md) | AI-assisted development, agents and LLM tools. | 17 |
 | [Apple](topics/apple.md) | Apple news, Mac tips, Swift and podcasts. | 51 |
+| [Self-hosting](topics/self-hosting.md) | Homelab, Linux, containers and networking. | 15 |
 <!-- feeds:topics:end -->
 
 ## OPML downloads
@@ -19,12 +21,29 @@ A personal collection for people who follow a subject.
 <!-- feeds:downloads:start -->
 | Collection | Feeds |
 | --- | ---: |
-| [Everything](https://raw.githubusercontent.com/dilantha/curated-feeds/main/opml/all.opml) | 51 |
+| [Everything](https://raw.githubusercontent.com/dilantha/curated-feeds/main/opml/all.opml) | 83 |
+| [AI coding](https://raw.githubusercontent.com/dilantha/curated-feeds/main/opml/ai-coding.opml) | 17 |
 | [Apple](https://raw.githubusercontent.com/dilantha/curated-feeds/main/opml/apple.opml) | 51 |
+| [Self-hosting](https://raw.githubusercontent.com/dilantha/curated-feeds/main/opml/self-hosting.opml) | 15 |
 <!-- feeds:downloads:end -->
 
 Right-click a download and choose “Save link as”, then use your reader's
-“Import OPML” command. Importing creates a one-off copy.
+“Import OPML” command and select the file. The download button on the file's
+GitHub page also works. Free readers with OPML import include
+[NetNewsWire](https://netnewswire.com/help/mac/6.0/en/import-opml.html) and
+[FreshRSS](https://freshrss.github.io/FreshRSS/en/users/04_Subscriptions.html).
+Importing creates a one-off copy; later changes here only appear automatically
+if your reader can subscribe to an OPML URL. Raw downloads require repository
+access while this collection is private.
+
+## Make it your own
+
+1. Fork this repo, or choose **Use this template** for a clean history.
+2. Open **Actions** and enable workflows. The weekly check may need enabling separately.
+3. Edit `config.yaml` with your title, tagline, name, bio, links and repository details.
+4. Edit or delete files in `feeds/`. Copy the format to add a topic.
+5. Commit to `main`. The build workflow updates OPML, topic pages and README tables.
+6. Read through the README and change anything else that does not fit.
 
 ## Working locally
 
@@ -46,6 +65,11 @@ The `opml/` and `topics/` folders contain generated files; edit `feeds/` instead
 Build checks validate sources without requiring generated files to be current.
 Health checks flag problems for review; they never remove feeds.
 
+## Suggest a feed
+
+[Open a feed suggestion](../../issues/new?template=suggest-a-feed.yml) after
+reading [CONTRIBUTING.md](CONTRIBUTING.md). I keep this collection small.
+
 ## About the curator
 
 <!-- feeds:curator:start -->
@@ -54,10 +78,18 @@ I'm Dilantha Nanayakkara, a software engineer in Melbourne, Australia. These are
 [CalmCode](https://calmcode.co) · [X](https://x.com/dilantha) · [Medium](https://medium.com/@dilantha)
 <!-- feeds:curator:end -->
 
-## Status
+## Maintenance, credits and licences
 
-Stage 1 scaffold. Curator wording, feed selection and health findings await
-review. Publication documentation and GitHub workflows follow in Stage 3.
+I check feed health weekly. One `feed-health` issue tracks findings; a blocked
+feed may simply reject GitHub's servers. Nothing is removed automatically.
+GitHub may pause scheduled workflows in public repos after 60 days without
+activity; check Actions and re-enable the schedule when needed.
 
 For a more extensive collection of Apple developer blogs, see
 [iOS Dev Directory](https://iosdevdirectory.com/).
+
+The lists, descriptions, configuration, documentation and generated files use
+[CC0-1.0](LICENSE): reuse them however you like, with no credit needed.
+The Go code, tests and workflow scripts use [MIT](LICENSE-CODE): keep its notice
+with the code. A link back is welcome. Linked articles and podcasts retain
+their publishers' rights; these licences do not cover their content.

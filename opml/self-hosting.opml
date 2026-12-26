@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Dilantha&#39;s Curated Feeds: Self-hosting</title>
+    <ownerName>Dilantha Nanayakkara</ownerName>
+  </head>
+  <body>
+    <outline text="Sources" title="Sources">
+      <outline text="selfh.st" title="selfh.st" type="rss" xmlUrl="https://selfh.st/rss/" htmlUrl="https://selfh.st/" description="Weekly self-hosting news and app discovery."></outline>
+      <outline text="Jeff Geerling" title="Jeff Geerling" type="rss" xmlUrl="https://www.jeffgeerling.com/blog.xml" htmlUrl="https://www.jeffgeerling.com/" description="Hands-on hardware, Linux and Raspberry Pi projects; broader tech too."></outline>
+      <outline text="Tailscale" title="Tailscale" type="rss" xmlUrl="https://tailscale.com/blog/index.xml" htmlUrl="https://tailscale.com/blog" description="Private networking tutorials and product engineering; official source."></outline>
+      <outline text="Fedora Magazine" title="Fedora Magazine" type="rss" xmlUrl="https://fedoramagazine.org/feed/" htmlUrl="https://fedoramagazine.org/" description="Linux administration and practical Fedora guides; desktop posts too."></outline>
+      <outline text="LinuxServer Updates" title="LinuxServer Updates" type="rss" xmlUrl="https://info.linuxserver.io/index.xml" htmlUrl="https://info.linuxserver.io/" description="Container changes, security and deprecations; operational notices."></outline>
+      <outline text="ServeTheHome" title="ServeTheHome" type="rss" xmlUrl="https://www.servethehome.com/feed/" htmlUrl="https://www.servethehome.com/" description="Server, storage and networking hardware tests; relatively busy."></outline>
+      <outline text="Home Assistant" title="Home Assistant" type="rss" xmlUrl="https://www.home-assistant.io/atom.xml" htmlUrl="https://www.home-assistant.io/blog/" description="Local automation releases and integrations for managing a local smart home."></outline>
+      <outline text="Virtualization Howto" title="Virtualization Howto" type="rss" xmlUrl="https://www.virtualizationhowto.com/feed/" htmlUrl="https://www.virtualizationhowto.com/" description="Proxmox, virtualisation and homelab guides; frequent list posts."></outline>
+      <outline text="WunderTech" title="WunderTech" type="rss" xmlUrl="https://www.wundertech.net/feed/" htmlUrl="https://www.wundertech.net/" description="NAS, backups, Proxmox and container setup guides; buying advice too."></outline>
+      <outline text="Linux Handbook" title="Linux Handbook" type="rss" xmlUrl="https://linuxhandbook.com/rss/" htmlUrl="https://linuxhandbook.com/" description="Linux server administration and command-line tutorials."></outline>
+      <outline text="Docker" title="Docker" type="rss" xmlUrl="https://www.docker.com/blog/feed/" htmlUrl="https://www.docker.com/blog/" description="Official container tooling and deployment guides; AI coverage too."></outline>
+      <outline text="Jellyfin" title="Jellyfin" type="rss" xmlUrl="https://jellyfin.org/posts/rss.xml" htmlUrl="https://jellyfin.org/posts/" description="Media server and client releases, plus project progress."></outline>
+      <outline text="Crosstalk Solutions" title="Crosstalk Solutions" type="rss" xmlUrl="https://www.crosstalksolutions.com/feed/" htmlUrl="https://www.crosstalksolutions.com/" description="Practical networking, UniFi and Pi-hole; commercial content too."></outline>
+      <outline text="Alex Kretzschmar" title="Alex Kretzschmar" type="rss" xmlUrl="https://blog.ktz.me/rss/" htmlUrl="https://blog.ktz.me/" description="Personal home-server, media and hardware projects; mixed interests."></outline>
+      <outline text="Noted" title="Noted" type="rss" xmlUrl="https://noted.lol/rss/" htmlUrl="https://noted.lol/" description="Self-hosted app walkthroughs and homelab setup guides."></outline>
+    </outline>
+  </body>
+</opml>

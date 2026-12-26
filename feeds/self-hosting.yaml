@@ -1,0 +1,65 @@
+title: Self-hosting
+description: Homelab, Linux, containers and networking.
+groups:
+  - name: Sources
+    feeds:
+      - title: selfh.st
+        feed: https://selfh.st/rss/
+        site: https://selfh.st/
+        description: Weekly self-hosting news and app discovery.
+      - title: Jeff Geerling
+        feed: https://www.jeffgeerling.com/blog.xml
+        site: https://www.jeffgeerling.com/
+        description: Hands-on hardware, Linux and Raspberry Pi projects; broader tech too.
+      - title: Tailscale
+        feed: https://tailscale.com/blog/index.xml
+        site: https://tailscale.com/blog
+        description: Private networking tutorials and product engineering; official source.
+      - title: Fedora Magazine
+        feed: https://fedoramagazine.org/feed/
+        site: https://fedoramagazine.org/
+        description: Linux administration and practical Fedora guides; desktop posts too.
+      - title: LinuxServer Updates
+        feed: https://info.linuxserver.io/index.xml
+        site: https://info.linuxserver.io/
+        description: Container changes, security and deprecations; operational notices.
+      - title: ServeTheHome
+        feed: https://www.servethehome.com/feed/
+        site: https://www.servethehome.com/
+        description: Server, storage and networking hardware tests; relatively busy.
+      - title: Home Assistant
+        feed: https://www.home-assistant.io/atom.xml
+        site: https://www.home-assistant.io/blog/
+        description: Local automation releases and integrations for managing a local smart home.
+      - title: Virtualization Howto
+        feed: https://www.virtualizationhowto.com/feed/
+        site: https://www.virtualizationhowto.com/
+        description: Proxmox, virtualisation and homelab guides; frequent list posts.
+      - title: WunderTech
+        feed: https://www.wundertech.net/feed/
+        site: https://www.wundertech.net/
+        description: NAS, backups, Proxmox and container setup guides; buying advice too.
+      - title: Linux Handbook
+        feed: https://linuxhandbook.com/rss/
+        site: https://linuxhandbook.com/
+        description: Linux server administration and command-line tutorials.
+      - title: Docker
+        feed: https://www.docker.com/blog/feed/
+        site: https://www.docker.com/blog/
+        description: Official container tooling and deployment guides; AI coverage too.
+      - title: Jellyfin
+        feed: https://jellyfin.org/posts/rss.xml
+        site: https://jellyfin.org/posts/
+        description: Media server and client releases, plus project progress.
+      - title: Crosstalk Solutions
+        feed: https://www.crosstalksolutions.com/feed/
+        site: https://www.crosstalksolutions.com/
+        description: Practical networking, UniFi and Pi-hole; commercial content too.
+      - title: Alex Kretzschmar
+        feed: https://blog.ktz.me/rss/
+        site: https://blog.ktz.me/
+        description: Personal home-server, media and hardware projects; mixed interests.
+      - title: Noted
+        feed: https://noted.lol/rss/
+        site: https://noted.lol/
+        description: Self-hosted app walkthroughs and homelab setup guides.
