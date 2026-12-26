@@ -75,7 +75,7 @@ reading [CONTRIBUTING.md](CONTRIBUTING.md). I keep this collection small.
 <!-- feeds:curator:start -->
 I'm Dilantha Nanayakkara, a software engineer in Melbourne, Australia. These are the feeds I follow.
 
-[CalmCode](https://calmcode.co) · [X](https://x.com/dilantha) · [Medium](https://medium.com/@dilantha)
+[Calm Code](https://calmcode.dev/) · [X](https://x.com/dilantha) · [Medium](https://medium.com/@dilantha)
 <!-- feeds:curator:end -->
 
 ## Maintenance, credits and licences

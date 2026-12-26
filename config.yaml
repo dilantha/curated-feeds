@@ -4,8 +4,8 @@ curator:
   name: Dilantha Nanayakkara
   bio: I'm Dilantha Nanayakkara, a software engineer in Melbourne, Australia. These are the feeds I follow.
   links:
-    - label: CalmCode
-      url: https://calmcode.co
+    - label: Calm Code
+      url: https://calmcode.dev/
     - label: X
       url: https://x.com/dilantha
     - label: Medium
