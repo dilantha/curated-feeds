@@ -6,6 +6,9 @@ The sites, blogs and podcasts I follow, sorted by topic.
 
 A personal collection for people who follow a subject.
 
+**New to RSS? [Get started: choose a reader and import feeds](GETTING-STARTED.md).**
+No GitHub account or software development tools needed.
+
 ## Browse
 
 <!-- feeds:topics:start -->
@@ -27,13 +30,8 @@ A personal collection for people who follow a subject.
 | [Self-hosting](https://raw.githubusercontent.com/dilantha/curated-feeds/main/opml/self-hosting.opml) | 15 |
 <!-- feeds:downloads:end -->
 
-Right-click a download and choose “Save link as”, then use your reader's
-“Import OPML” command and select the file. The download button on the file's
-GitHub page also works. Free readers with OPML import include
-[NetNewsWire](https://netnewswire.com/help/mac/6.0/en/import-opml.html) and
-[FreshRSS](https://freshrss.github.io/FreshRSS/en/users/04_Subscriptions.html).
-Importing creates a one-off copy; later changes here only appear automatically
-if your reader can subscribe to an OPML URL.
+Choose one topic or Everything, then follow the
+[download and import guide](GETTING-STARTED.md#download-a-collection).
 
 ## Make it your own
 
