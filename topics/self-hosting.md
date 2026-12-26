@@ -4,11 +4,14 @@ Homelab, Linux, containers and networking.
 
 15 feeds · [Download OPML](../opml/self-hosting.opml)
 
-- [Sources](#group-1)
+- [Homelab &amp; Guides](#group-1)
+- [Linux &amp; Containers](#group-2)
+- [Networking](#group-3)
+- [Apps &amp; Projects](#group-4)
 
 <a id="group-1"></a>
 
-## Sources
+## Homelab &amp; Guides
 
 ### [selfh.st](https://selfh.st/)
 
@@ -22,35 +25,11 @@ Hands-on hardware, Linux and Raspberry Pi projects; broader tech too.
 
 [RSS feed](https://www.jeffgeerling.com/blog.xml)
 
-### [Tailscale](https://tailscale.com/blog)
-
-Private networking tutorials and product engineering; official source.
-
-[RSS feed](https://tailscale.com/blog/index.xml)
-
-### [Fedora Magazine](https://fedoramagazine.org/)
-
-Linux administration and practical Fedora guides; desktop posts too.
-
-[RSS feed](https://fedoramagazine.org/feed/)
-
-### [LinuxServer Updates](https://info.linuxserver.io/)
-
-Container changes, security and deprecations; operational notices.
-
-[RSS feed](https://info.linuxserver.io/index.xml)
-
 ### [ServeTheHome](https://www.servethehome.com/)
 
 Server, storage and networking hardware tests; relatively busy.
 
 [RSS feed](https://www.servethehome.com/feed/)
-
-### [Home Assistant](https://www.home-assistant.io/blog/)
-
-Local automation releases and integrations for managing a local smart home.
-
-[RSS feed](https://www.home-assistant.io/atom.xml)
 
 ### [Virtualization Howto](https://www.virtualizationhowto.com/)
 
@@ -64,6 +43,34 @@ NAS, backups, Proxmox and container setup guides; buying advice too.
 
 [RSS feed](https://www.wundertech.net/feed/)
 
+### [Alex Kretzschmar](https://blog.ktz.me/)
+
+Personal home-server, media and hardware projects; mixed interests.
+
+[RSS feed](https://blog.ktz.me/rss/)
+
+### [Noted](https://noted.lol/)
+
+Self-hosted app walkthroughs and homelab setup guides.
+
+[RSS feed](https://noted.lol/rss/)
+
+<a id="group-2"></a>
+
+## Linux &amp; Containers
+
+### [Fedora Magazine](https://fedoramagazine.org/)
+
+Linux administration and practical Fedora guides; desktop posts too.
+
+[RSS feed](https://fedoramagazine.org/feed/)
+
+### [LinuxServer Updates](https://info.linuxserver.io/)
+
+Container changes, security and deprecations; operational notices.
+
+[RSS feed](https://info.linuxserver.io/index.xml)
+
 ### [Linux Handbook](https://linuxhandbook.com/)
 
 Linux server administration and command-line tutorials.
@@ -76,11 +83,15 @@ Official container tooling and deployment guides; AI coverage too.
 
 [RSS feed](https://www.docker.com/blog/feed/)
 
-### [Jellyfin](https://jellyfin.org/posts/)
+<a id="group-3"></a>
 
-Media server and client releases, plus project progress.
+## Networking
 
-[RSS feed](https://jellyfin.org/posts/rss.xml)
+### [Tailscale](https://tailscale.com/blog)
+
+Private networking tutorials and product engineering; official source.
+
+[RSS feed](https://tailscale.com/blog/index.xml)
 
 ### [Crosstalk Solutions](https://www.crosstalksolutions.com/)
 
@@ -88,16 +99,20 @@ Practical networking, UniFi and Pi-hole; commercial content too.
 
 [RSS feed](https://www.crosstalksolutions.com/feed/)
 
-### [Alex Kretzschmar](https://blog.ktz.me/)
+<a id="group-4"></a>
 
-Personal home-server, media and hardware projects; mixed interests.
+## Apps &amp; Projects
 
-[RSS feed](https://blog.ktz.me/rss/)
+### [Home Assistant](https://www.home-assistant.io/blog/)
 
-### [Noted](https://noted.lol/)
+Local automation releases and integrations for managing a local smart home.
 
-Self-hosted app walkthroughs and homelab setup guides.
+[RSS feed](https://www.home-assistant.io/atom.xml)
 
-[RSS feed](https://noted.lol/rss/)
+### [Jellyfin](https://jellyfin.org/posts/)
+
+Media server and client releases, plus project progress.
+
+[RSS feed](https://jellyfin.org/posts/rss.xml)
 
 [Part of Dilantha's Curated Feeds](../README.md)

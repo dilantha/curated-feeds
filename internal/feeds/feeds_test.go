@@ -7,6 +7,7 @@ import (
 	"net/http/httptest"
 	"os"
 	"path/filepath"
+	"reflect"
 	"strings"
 	"testing"
 	"time"
@@ -89,7 +90,7 @@ func TestBuild(t *testing.T) {
 	if e := xml.Unmarshal([]byte(first), &doc); e != nil {
 		t.Fatal(e)
 	}
-	if doc.Head.Title != "Other Collection: Tools" || doc.Head.Owner != "Another Person" || doc.Body.Outlines[0].Text != "Developer Tools & Services" {
+	if doc.Head.Title != "Other Collection: Tools" || doc.Head.Owner != "Another Person" || len(doc.Body.Outlines) != 1 || doc.Body.Outlines[0].Text != "Tools" || doc.Body.Outlines[0].Title != "Tools" || doc.Body.Outlines[0].Children[0].Text != "Developer Tools & Services" {
 		t.Fatal("branding or XML round trip failed")
 	}
 	if !strings.Contains(page, "&lt;script&gt; &amp; \\*news\\*") || !strings.Contains(page, "Tools \\[news\\]") || !strings.Contains(page, "High volume") {
@@ -107,6 +108,9 @@ func TestBuild(t *testing.T) {
 	var all OPML
 	if e := xml.Unmarshal([]byte(get(t, root, "opml/all.opml")), &all); e != nil {
 		t.Fatal(e)
+	}
+	if !reflect.DeepEqual(doc.Body.Outlines, all.Body.Outlines) {
+		t.Fatal("individual and combined OPML folder hierarchies differ")
 	}
 	if len(all.Body.Outlines[0].Children[0].Children) != 1 {
 		t.Fatal("missing nested group")

@@ -91,12 +91,13 @@ func Build(root string, check bool) error {
 		}
 		fmt.Fprintf(&page, "\n%s\n", link("Part of "+c.Title, "../README.md"))
 		files["topics/"+t.Slug+".md"] = []byte(page.String())
-		b, err := opml(c, t.Title, outlines(t))
+		folder := Outline{Text: t.Title, Title: t.Title, Children: outlines(t)}
+		b, err := opml(c, t.Title, []Outline{folder})
 		if err != nil {
 			return err
 		}
 		files["opml/"+t.Slug+".opml"] = b
-		all = append(all, Outline{Text: t.Title, Title: t.Title, Children: outlines(t)})
+		all = append(all, folder)
 	}
 	b, e := opml(c, "Everything", all)
 	if e != nil {
