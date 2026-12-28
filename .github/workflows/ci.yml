@@ -12,5 +12,20 @@ jobs:
       - uses: actions/setup-go@v5
         with:
           go-version-file: go.mod
+      - name: Install guide renderers
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz-subset0
+          python3 -m venv "$RUNNER_TEMP/guide-renderers"
+          "$RUNNER_TEMP/guide-renderers/bin/python" -m pip install 'weasyprint==68.0'
+          echo "$RUNNER_TEMP/guide-renderers/bin" >> "$GITHUB_PATH"
       - run: go test ./...
       - run: go run ./cmd/feeds build --check
+      - name: Generate complete reader bundle
+        run: go run ./cmd/feeds bundle --version v0.0.0 --output curated-feeds.zip
+      - name: Upload reader bundle for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: reader-bundle
+          path: curated-feeds.zip
+          if-no-files-found: error

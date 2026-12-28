@@ -1,0 +1,47 @@
+name: Release reader bundle
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - name: Install guide renderers
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz-subset0
+          python3 -m venv "$RUNNER_TEMP/guide-renderers"
+          "$RUNNER_TEMP/guide-renderers/bin/python" -m pip install 'weasyprint==68.0'
+          echo "$RUNNER_TEMP/guide-renderers/bin" >> "$GITHUB_PATH"
+      - run: go test ./...
+      - run: go run ./cmd/feeds build --check
+      - name: Generate reader bundle from tagged sources
+        env:
+          VERSION: ${{ github.ref_name }}
+        run: go run ./cmd/feeds bundle --version "$VERSION" --output curated-feeds.zip
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ github.ref_name }}
+        run: |
+          cat > release-notes.txt <<'NOTES'
+          Download **curated-feeds.zip** under Assets, extract it and open **START-HERE.html** in a browser or **START-HERE.pdf** in a PDF reader.
+          It includes Everything and individual topic OPML files, instructions and licences.
+          Choose one topic or Everything; importing every file can create duplicates.
+
+          **Source code (zip)** and **Source code (tar.gz)** are developer archives,
+          not the reader bundle. Importing is a snapshot: later collection changes
+          do not automatically update your subscriptions.
+          NOTES
+          gh release create "$VERSION" curated-feeds.zip --verify-tag \
+            --title "Curated feeds $VERSION" --notes-file release-notes.txt \
+            --generate-notes

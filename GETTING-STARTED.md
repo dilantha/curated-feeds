@@ -36,6 +36,26 @@ before upgrading; prices and billing terms can vary. The free folder limit may
 not accommodate all the nested groups in this collection: start small and check
 the import result rather than paying just to try RSS.
 
+## Download and unzip a bundle
+
+For a single download, open the
+[latest reader bundle](https://github.com/dilantha/curated-feeds/releases/latest/download/curated-feeds.zip).
+If no release is available yet, use the individual files in the next section.
+On a release page, expand **Assets** and choose **curated-feeds.zip**;
+**Source code (zip)** and **Source code (tar.gz)** are developer archives.
+
+1. Save **curated-feeds.zip** to Downloads (or Files on a phone or tablet).
+2. On a Mac, double-click the ZIP. On Windows, right-click it and choose
+   **Extract All**, then **Extract**. In iPhone/iPad Files, tap the ZIP.
+   On Android, use your file manager's **Extract** option if available.
+3. Open the extracted **curated-feeds-v…** folder, then **START-HERE.html** or **START-HERE.pdf**.
+   Each identifies the release version and each file.
+4. Open the **opml** folder when your reader asks which file to import.
+   Choose one topic, or **all.opml** for Everything. Do not select the ZIP.
+
+The ZIP includes this guide for offline reading and the applicable licences.
+You need internet access to install a reader, open external help links and fetch articles.
+
 ## Download a collection
 
 1. Choose one file below. **Everything already includes every topic**; do not
@@ -63,7 +83,9 @@ it again. The links above always point to the current online collection.
 
 These steps were checked against the official **6.1 help books**, linked below.
 The website now advertises NetNewsWire 7; the available detailed import help is
-for 6.1. These are documentation checks, not a test in an installed version 7.
+for 6.1. The bundled Everything OPML was also imported into a temporary local account
+in NetNewsWire 7.4.1 on 28 December 2026; all three topic folders appeared.
+The test account was removed afterwards.
 If your menus differ, consult [NetNewsWire Help](https://netnewswire.com/help/).
 
 ### Mac
@@ -222,6 +244,6 @@ subscription addresses or unredacted diagnostic logs.
 ---
 
 This guide is the maintained source for online and bundled getting-started
-instructions. Release packaging should reuse it rather than maintain a second
-copy. Documentation is [CC0-1.0](https://github.com/dilantha/curated-feeds/blob/main/LICENSE);
+instructions. Release packaging reuses it rather than maintaining a second copy.
+Documentation is [CC0-1.0](https://github.com/dilantha/curated-feeds/blob/main/LICENSE);
 linked publishers' content retains its own rights.

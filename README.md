@@ -9,6 +9,12 @@ A personal collection for people who follow a subject.
 **New to RSS? [Get started: choose a reader and import feeds](GETTING-STARTED.md).**
 No GitHub account or software development tools needed.
 
+[Download the latest reader bundle (ZIP)](https://github.com/dilantha/curated-feeds/releases/latest/download/curated-feeds.zip),
+unzip it and open **START-HERE.html** in a browser or **START-HERE.pdf** in a PDF reader. It includes the full collection, individual
+topics and instructions. Until the first release is published, use the
+[individual downloads below](#opml-downloads).
+The release's **Source code** archives are for developers; choose **curated-feeds.zip**.
+
 ## Browse
 
 <!-- feeds:topics:start -->
