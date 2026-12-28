@@ -14,7 +14,7 @@ import (
 
 func run(args []string) error {
 	if len(args) == 0 {
-		return fmt.Errorf("usage: feeds import <file.opml> | build [--check] | check [--json]")
+		return fmt.Errorf("usage: feeds import <file.opml> | build [--check] | bundle --version vMAJOR.MINOR.PATCH --output file.zip | check [--json]")
 	}
 	switch args[0] {
 	case "import":
@@ -44,6 +44,17 @@ func run(args []string) error {
 			return fmt.Errorf("unexpected argument")
 		}
 		return feeds.Build(".", *check)
+	case "bundle":
+		fs := flag.NewFlagSet("bundle", flag.ContinueOnError)
+		version := fs.String("version", "", "release version (vMAJOR.MINOR.PATCH)")
+		output := fs.String("output", "curated-feeds.zip", "output ZIP path")
+		if e := fs.Parse(args[1:]); e != nil {
+			return e
+		}
+		if fs.NArg() > 0 {
+			return fmt.Errorf("unexpected argument")
+		}
+		return feeds.Bundle(".", *version, *output)
 	case "check":
 		fs := flag.NewFlagSet("check", flag.ContinueOnError)
 		asJSON := fs.Bool("json", false, "emit JSON")
